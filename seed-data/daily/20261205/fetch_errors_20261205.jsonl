@@ -1,0 +1,7 @@
+{"source": "新浪财经", "source_id": "sina_finance", "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkayurq5384358.shtml", "error": "HTTP Error 404: Not Found", "crawled_at": "2026-12-05T01:11:55.459889+08:00"}
+{"source": "新浪财经", "source_id": "sina_finance", "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqis5498213.shtml", "error": "HTTP Error 404: Not Found", "crawled_at": "2026-12-05T01:11:55.459889+08:00"}
+{"source": "证券时报", "source_id": "stcn", "url": "https://www.stcn.com/article/detail/4367381.html", "error": "<urlopen error [Errno 104] Connection reset by peer>", "crawled_at": "2026-12-05T01:16:29.528783+08:00"}
+{"source": "证券时报", "source_id": "stcn", "url": "https://www.stcn.com/article/detail/4367869.html", "error": "<urlopen error [Errno 104] Connection reset by peer>", "crawled_at": "2026-12-05T01:16:29.528783+08:00"}
+{"source": "证券时报", "source_id": "stcn", "url": "https://www.stcn.com/article/detail/4367888.html", "error": "<urlopen error [Errno 104] Connection reset by peer>", "crawled_at": "2026-12-05T01:16:29.528783+08:00"}
+{"source": "证券时报", "source_id": "stcn", "url": "https://www.stcn.com/article/detail/4365859.html", "error": "<urlopen error [Errno 104] Connection reset by peer>", "crawled_at": "2026-12-05T01:16:29.528783+08:00"}
+{"source": "证券时报", "source_id": "stcn", "url": "https://www.stcn.com/article/detail/4367574.html", "error": "<urlopen error [Errno 104] Connection reset by peer>", "crawled_at": "2026-12-05T01:16:29.528783+08:00"}
