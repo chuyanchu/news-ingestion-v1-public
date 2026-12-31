@@ -1,0 +1,22 @@
+{
+  "5f5d8c8cbef25e055e0163bc": {
+    "enabled": false,
+    "error": "HTTP Error 402: Payment Required"
+  },
+  "81741fb6fcf15539acb18e67": {
+    "enabled": false,
+    "error": "HTTP Error 402: Payment Required"
+  },
+  "81c83732f4cfc75827bed6c6": {
+    "enabled": false,
+    "error": "HTTP Error 402: Payment Required"
+  },
+  "94381a1dcff7176f307771e4": {
+    "enabled": false,
+    "error": "HTTP Error 402: Payment Required"
+  },
+  "8c42dabba8cb26afa6b67afd": {
+    "enabled": false,
+    "error": "HTTP Error 402: Payment Required"
+  }
+}
